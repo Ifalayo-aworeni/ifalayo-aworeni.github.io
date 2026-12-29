@@ -27,5 +27,34 @@
     "In Yoruba thought, a person’s beauty does not end with appearance. It shows in ìwà, character: in how one speaks, listens, keeps one’s word and treats others."
    ]
   }
+ },
+ {
+  "id": 2,
+  "tema": "Cultura",
+  "titulo": "Ifá",
+  "sub": "Uma biblioteca guardada na memória",
+  "texto": "O corpo literário de Ifá reúne 256 odù, cada um com muitos versos, transmitidos pela palavra de geração em geração. A UNESCO reconhece Ifá como patrimônio cultural imaterial da humanidade.",
+  "fontes": [
+   {
+    "autor": "UNESCO",
+    "obra": "Ifa divination system",
+    "veiculo": "Lista Representativa do Patrimônio Cultural Imaterial, 2008",
+    "url": "https://ich.unesco.org/en/RL/ifa-divination-system-00146"
+   }
+  ],
+  "i18n": {
+   "fr": [
+    "Une bibliothèque gardée en mémoire",
+    "Le corpus littéraire d’Ifá réunit 256 odù, chacun riche de nombreux vers, transmis par la parole de génération en génération. L’UNESCO reconnaît Ifá comme patrimoine culturel immatériel de l’humanité."
+   ],
+   "es": [
+    "Una biblioteca guardada en la memoria",
+    "El cuerpo literario de Ifá reúne 256 odù, cada uno con muchos versos, transmitidos por la palabra de generación en generación. La UNESCO reconoce a Ifá como patrimonio cultural inmaterial de la humanidad."
+   ],
+   "en": [
+    "A library kept in memory",
+    "The literary corpus of Ifá gathers 256 odù, each with many verses, passed on by word of mouth from generation to generation. UNESCO recognises Ifá as intangible cultural heritage of humanity."
+   ]
+  }
  }
 ]
