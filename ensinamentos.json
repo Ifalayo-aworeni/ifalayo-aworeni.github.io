@@ -1,1 +1,31 @@
-[]
+[
+ {
+  "id": 1,
+  "tema": "Conduta",
+  "titulo": "Ìwà l’ẹwà",
+  "sub": "O caráter é beleza",
+  "texto": "Para o pensamento iorubá, a beleza de uma pessoa não termina na aparência. Ela se revela no ìwà, o caráter: no modo de falar, de ouvir, de cumprir a palavra e de tratar os outros.",
+  "fontes": [
+   {
+    "autor": "Rowland Abiodun",
+    "obra": "O conceito de ìwà na estética iorubá",
+    "veiculo": "Problemata, v. 13, n. 1, 2022. Tradução de Kim Camargo e Wanderson Flor do Nascimento",
+    "url": "https://periodicos.ufpb.br/index.php/problemata/article/view/63183"
+   }
+  ],
+  "i18n": {
+   "fr": [
+    "Le caractère est beauté",
+    "Dans la pensée yorouba, la beauté d’une personne ne s’arrête pas à l’apparence. Elle se révèle dans l’ìwà, le caractère : la façon de parler, d’écouter, de tenir parole et de traiter les autres."
+   ],
+   "es": [
+    "El carácter es belleza",
+    "Para el pensamiento yoruba, la belleza de una persona no termina en la apariencia. Se revela en el ìwà, el carácter: en el modo de hablar, de escuchar, de cumplir la palabra y de tratar a los demás."
+   ],
+   "en": [
+    "Character is beauty",
+    "In Yoruba thought, a person’s beauty does not end with appearance. It shows in ìwà, character: in how one speaks, listens, keeps one’s word and treats others."
+   ]
+  }
+ }
+]
