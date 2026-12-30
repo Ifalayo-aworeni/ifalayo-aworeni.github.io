@@ -56,5 +56,40 @@
     "The literary corpus of Ifá gathers 256 odù, each with many verses, passed on by word of mouth from generation to generation. UNESCO recognises Ifá as intangible cultural heritage of humanity."
    ]
   }
+ },
+ {
+  "id": 3,
+  "tema": "Mulheres ilustres",
+  "titulo": "Mãe Stella de Oxóssi",
+  "sub": "1925 – 2018",
+  "texto": "Enfermeira por cerca de trinta anos, escritora e quinta ialorixá do Ilê Axé Opô Afonjá. Em 2013, foi a primeira ialorixá eleita para a Academia de Letras da Bahia.",
+  "fontes": [
+   {
+    "autor": "Agência Senado",
+    "obra": "Legado religioso e social de Mãe Stella de Oxóssi é reverenciado em sessão solene",
+    "veiculo": "Senado Notícias, 2025",
+    "url": "https://www12.senado.leg.br/noticias/materias/2025/06/12/legado-religioso-e-social-de-mae-stella-de-oxossi-e-reverenciado-em-sessao-solene"
+   },
+   {
+    "autor": "Alma Preta",
+    "obra": "Mãe Stella: “o racismo não pode incendiar o que foi essa grande mulher”",
+    "veiculo": "Alma Preta, 2022",
+    "url": "https://almapreta.com.br/sessao/cotidiano/mae-stella-o-racismo-nao-pode-incendiar-o-que-foi-essa-grande-mulher/"
+   }
+  ],
+  "i18n": {
+   "fr": [
+    "1925 – 2018",
+    "Infirmière pendant une trentaine d’années, écrivaine et cinquième ialorixá de l’Ilê Axé Opô Afonjá. En 2013, elle a été la première ialorixá élue à l’Académie des lettres de Bahia."
+   ],
+   "es": [
+    "1925 – 2018",
+    "Enfermera durante unos treinta años, escritora y quinta ialorixá del Ilê Axé Opô Afonjá. En 2013 fue la primera ialorixá elegida para la Academia de Letras de Bahía."
+   ],
+   "en": [
+    "1925 – 2018",
+    "A nurse for some thirty years, a writer and the fifth ialorixá of Ilê Axé Opô Afonjá. In 2013, she was the first ialorixá elected to the Bahia Academy of Letters."
+   ]
+  }
  }
 ]
