@@ -91,5 +91,34 @@
     "A nurse for some thirty years, a writer and the fifth ialorixá of Ilê Axé Opô Afonjá. In 2013, she was the first ialorixá elected to the Bahia Academy of Letters."
    ]
   }
+ },
+ {
+  "id": 3.5,
+  "tema": "Leitura",
+  "titulo": "História da Umbanda",
+  "sub": "Alexandre Cumino, Madras Editora",
+  "texto": "Como a Umbanda construiu a sua identidade de religião brasileira? O livro percorre essa história em linguagem simples, com método de pesquisa. Serve a quem começa e a quem já estuda.",
+  "fontes": [
+   {
+    "autor": "Alexandre Cumino",
+    "obra": "História da Umbanda: uma religião brasileira",
+    "veiculo": "São Paulo, Madras Editora, 2010",
+    "url": "https://www.madras.com.br/umbanda/historia-da-umbanda"
+   }
+  ],
+  "i18n": {
+   "fr": [
+    "Alexandre Cumino, Madras Editora",
+    "Comment l’Umbanda a-t-elle construit son identité de religion brésilienne ? Le livre parcourt cette histoire dans une langue simple, avec une méthode de recherche. Pour les débutants comme pour ceux qui l’étudient déjà."
+   ],
+   "es": [
+    "Alexandre Cumino, Madras Editora",
+    "¿Cómo construyó la Umbanda su identidad de religión brasileña? El libro recorre esa historia en un lenguaje sencillo, con método de investigación. Sirve a quien empieza y a quien ya estudia."
+   ],
+   "en": [
+    "Alexandre Cumino, Madras Editora",
+    "How did Umbanda build its identity as a Brazilian religion? The book follows that history in plain language, with a research method. For beginners and for those who already study it."
+   ]
+  }
  }
 ]
