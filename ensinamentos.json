@@ -120,5 +120,35 @@
     "How did Umbanda build its identity as a Brazilian religion? The book follows that history in plain language, with a research method. For beginners and for those who already study it."
    ]
   }
+ },
+ {
+  "id": 4,
+  "tema": "Ìyàmi, as grandes mães",
+  "titulo": "Gẹ̀lẹ̀dẹ́",
+  "sub": "Um povo que celebra suas mães",
+  "texto": "Em Benim, na Nigéria e no Togo, máscaras, danças e cantos do Gẹ̀lẹ̀dẹ́ homenageiam Ìyá Nlá, a mãe primordial, e o papel das mulheres na vida da comunidade.",
+  "fontes": [
+   {
+    "autor": "UNESCO",
+    "obra": "Oral heritage of Gelede",
+    "veiculo": "Lista Representativa do Patrimônio Cultural Imaterial, 2008",
+    "url": "https://ich.unesco.org/en/RL/oral-heritage-of-gelede-00002"
+   }
+  ],
+  "i18n": {
+   "fr": [
+    "Un peuple qui célèbre ses mères",
+    "Au Bénin, au Nigeria et au Togo, les masques, les danses et les chants du Gẹ̀lẹ̀dẹ́ rendent hommage à Ìyá Nlá, la mère primordiale, et au rôle des femmes dans la vie de la communauté."
+   ],
+   "es": [
+    "Un pueblo que celebra a sus madres",
+    "En Benín, Nigeria y Togo, las máscaras, las danzas y los cantos del Gẹ̀lẹ̀dẹ́ rinden homenaje a Ìyá Nlá, la madre primordial, y al papel de las mujeres en la vida de la comunidad."
+   ],
+   "en": [
+    "A people who celebrate their mothers",
+    "In Benin, Nigeria and Togo, the masks, dances and songs of Gẹ̀lẹ̀dẹ́ honour Ìyá Nlá, the primordial mother, and the role of women in community life."
+   ]
+  },
+  "selo": "ifa"
  }
 ]
