@@ -186,5 +186,35 @@
    ]
   },
   "selo": "ifa"
+ },
+ {
+  "id": 6,
+  "tema": "Mulheres no Ifá",
+  "titulo": "Ìyánífá",
+  "sub": "Mãe em Ifá",
+  "texto": "Ìyá é mãe. Ìyánífá é a sacerdotisa de Ifá, mulher que dedica anos ao estudo e à memória dos odù. Seu caminho lembra que o saber também tem voz feminina.",
+  "fontes": [
+   {
+    "autor": "José Henrique de Freitas Santos e Omidire Anike Ruth",
+    "obra": "O saber é nosso: a metamorfose do saber ancestral africano ao poder feminino nas sociedades iorubana e brasileira",
+    "veiculo": "Fólio – Revista de Letras, v. 14, n. 2, 2022",
+    "url": "https://periodicos2.uesb.br/index.php/folio/article/download/11401/7520/37839"
+   }
+  ],
+  "i18n": {
+   "fr": [
+    "Mère en Ifá",
+    "Ìyá signifie mère. L’Ìyánífá est la prêtresse d’Ifá, une femme qui consacre des années à l’étude et à la mémoire des odù. Son chemin rappelle que le savoir a aussi une voix féminine."
+   ],
+   "es": [
+    "Madre en Ifá",
+    "Ìyá es madre. La Ìyánífá es la sacerdotisa de Ifá, mujer que dedica años al estudio y a la memoria de los odù. Su camino recuerda que el saber también tiene voz femenina."
+   ],
+   "en": [
+    "Mother in Ifá",
+    "Ìyá means mother. The Ìyánífá is the priestess of Ifá, a woman who devotes years to studying and memorising the odù. Her path reminds us that knowledge also has a female voice."
+   ]
+  },
+  "selo": "ifa"
  }
 ]
