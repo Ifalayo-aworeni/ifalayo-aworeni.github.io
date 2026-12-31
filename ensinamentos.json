@@ -150,5 +150,41 @@
    ]
   },
   "selo": "ifa"
+ },
+ {
+  "id": 5,
+  "tema": "Mulheres ilustres",
+  "titulo": "Mãe Aninha",
+  "sub": "Eugênia Anna dos Santos, 1869 – 1938",
+  "texto": "Fundou o Ilê Axé Opô Afonjá, em Salvador, em 1910. Nos anos 1930, levou ao governo federal a defesa da liberdade de culto. Queria ver seus filhos com anel no dedo: formados.",
+  "fontes": [
+   {
+    "autor": "Priscila Dórea",
+    "obra": "Mães de santo representam o acolhimento da maternidade espiritual",
+    "veiculo": "A Tarde Memória, 2025",
+    "url": "https://atarde.com.br/colunistas/atardememoria/maes-de-santo-representam-o-acolhimento-da-maternidade-espiritual-1317418"
+   },
+   {
+    "autor": "CartaCapital",
+    "obra": "A imortal baiana do candomblé",
+    "veiculo": "CartaCapital, 2013",
+    "url": "https://www.cartacapital.com.br/?p=23296"
+   }
+  ],
+  "i18n": {
+   "fr": [
+    "Eugênia Anna dos Santos, 1869 – 1938",
+    "Elle a fondé l’Ilê Axé Opô Afonjá, à Salvador, en 1910. Dans les années 1930, elle a défendu la liberté de culte auprès du gouvernement fédéral. Elle voulait voir ses enfants spirituels diplômés."
+   ],
+   "es": [
+    "Eugênia Anna dos Santos, 1869 – 1938",
+    "Fundó el Ilê Axé Opô Afonjá, en Salvador, en 1910. En los años 1930 defendió la libertad de culto ante el gobierno federal. Quería ver a sus hijos espirituales graduados."
+   ],
+   "en": [
+    "Eugênia Anna dos Santos, 1869 – 1938",
+    "She founded Ilê Axé Opô Afonjá, in Salvador, in 1910. In the 1930s, she took the defence of freedom of worship to the federal government. She wanted to see her spiritual children graduate."
+   ]
+  },
+  "selo": "ifa"
  }
 ]
