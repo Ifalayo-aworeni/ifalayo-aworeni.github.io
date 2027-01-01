@@ -216,5 +216,101 @@
    ]
   },
   "selo": "ifa"
+ },
+ {
+  "id": 13,
+  "tema": "Mulheres ilustres",
+  "titulo": "Iyá Nassô",
+  "sub": "Fundadora da Casa Branca, em Salvador",
+  "texto": "Nascida em terras iorubás, chegou à Bahia escravizada, por volta de 1810. Já liberta, fundou o Ilê Iyá Nassô Oká, a Casa Branca, primeiro templo afro-brasileiro reconhecido como patrimônio nacional.",
+  "fontes": [
+   {
+    "autor": "Lisa Earl Castillo",
+    "obra": "Iyá Nassô",
+    "veiculo": "Enslaved.org, adaptação de James Almeida, Briona Jones e Steven J. Niven, a partir do Dictionary of Caribbean and Afro-Latin American Biography",
+    "url": "https://enslaved.org/fullStory/16-23-106161/"
+   }
+  ],
+  "i18n": {
+   "fr": [
+    "Fondatrice de la Casa Branca, à Salvador",
+    "Née en terre yorouba, elle est arrivée à Bahia en esclavage, vers 1810. Devenue libre, elle a fondé l’Ilê Iyá Nassô Oká, la Casa Branca, premier temple afro-brésilien reconnu comme patrimoine national."
+   ],
+   "es": [
+    "Fundadora de la Casa Branca, en Salvador",
+    "Nacida en tierras yorubas, llegó a Bahía esclavizada, hacia 1810. Ya liberta, fundó el Ilê Iyá Nassô Oká, la Casa Branca, primer templo afrobrasileño reconocido como patrimonio nacional."
+   ],
+   "en": [
+    "Founder of Casa Branca, in Salvador",
+    "Born in Yorubaland, she arrived in Bahia enslaved, around 1810. Once free, she founded Ilê Iyá Nassô Oká, Casa Branca, the first Afro-Brazilian temple recognised as national heritage."
+   ]
+  },
+  "selo": "ifa"
+ },
+ {
+  "id": 7,
+  "tema": "Mulheres ilustres",
+  "titulo": "Mãe Menininha do Gantois",
+  "sub": "1894 – 1986",
+  "texto": "Assumiu o Terreiro do Gantois aos 28 anos e o conduziu por 64. Costureira e quituteira, abriu as portas da casa e fez do acolhimento a sua marca.",
+  "fontes": [
+   {
+    "autor": "Patricia Santos",
+    "obra": "Mãe Menininha: a ialorixá referência na luta contra o racismo religioso",
+    "veiculo": "Alma Preta, 2023",
+    "url": "https://almapreta.com.br/sessao/cotidiano/mae-menininha-referencia-na-luta-contra-o-racismo-religioso/"
+   },
+   {
+    "autor": "Marta Rodrigues",
+    "obra": "Mãe Menininha, uma entidade baiana",
+    "veiculo": "Bahia Notícias, 2011",
+    "url": "https://www.bahianoticias.com.br/artigo/371-mae-menininha-uma-entidade-baiana"
+   }
+  ],
+  "i18n": {
+   "fr": [
+    "1894 – 1986",
+    "Elle a pris la tête du Terreiro do Gantois à 28 ans et l’a dirigé pendant 64 ans. Couturière et cuisinière, elle a ouvert les portes de la maison et fait de l’accueil sa marque."
+   ],
+   "es": [
+    "1894 – 1986",
+    "Asumió el Terreiro do Gantois a los 28 años y lo condujo durante 64. Costurera y cocinera, abrió las puertas de la casa e hizo de la acogida su sello."
+   ],
+   "en": [
+    "1894 – 1986",
+    "She took over the Terreiro do Gantois at 28 and led it for 64 years. A seamstress and cook, she opened the doors of the house and made welcome her hallmark."
+   ]
+  },
+  "selo": "ifa"
+ },
+ {
+  "id": 9,
+  "tema": "Mulheres ilustres",
+  "titulo": "Mãe Beata de Yemonjá",
+  "sub": "1931 – 2017",
+  "texto": "Beatriz Moreira Costa, baiana, conduziu o Ilê Omi Oju Aro, em Nova Iguaçu. Escritora, levou para os livros histórias da tradição oral, como as de “Caroço de Dendê”.",
+  "fontes": [
+   {
+    "autor": "Felipe Fanuel Xavier Rodrigues",
+    "obra": "Literatura e sabedoria ancestral na obra de Mãe Beata de Yemonjá",
+    "veiculo": "Literafro, UFMG",
+    "url": "https://www.letras.ufmg.br/literafro/arquivos/autoras/MaeBeataCritica01Felipe.pdf"
+   }
+  ],
+  "i18n": {
+   "fr": [
+    "1931 – 2017",
+    "Beatriz Moreira Costa, née à Bahia, a dirigé l’Ilê Omi Oju Aro, à Nova Iguaçu. Écrivaine, elle a porté dans les livres des histoires de la tradition orale, comme celles de « Caroço de Dendê »."
+   ],
+   "es": [
+    "1931 – 2017",
+    "Beatriz Moreira Costa, bahiana, condujo el Ilê Omi Oju Aro, en Nova Iguaçu. Escritora, llevó a los libros historias de la tradición oral, como las de “Caroço de Dendê”."
+   ],
+   "en": [
+    "1931 – 2017",
+    "Beatriz Moreira Costa, from Bahia, led Ilê Omi Oju Aro, in Nova Iguaçu. A writer, she brought stories from the oral tradition into books, such as those in “Caroço de Dendê”."
+   ]
+  },
+  "selo": "ifa"
  }
 ]
